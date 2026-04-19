@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRITECH Admin SPA</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <h2>BRITECH ADMIN</h2>
+
+        <ul>
+            <li onclick="showPage('upload')"><i class="fas fa-upload"></i> Upload</li>
+            <li onclick="showPage('gallery')"><i class="fas fa-images"></i> Gallery</li>
+            <li onclick="showPage('settings')"><i class="fas fa-cog"></i> Settings</li>
+            <li onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</li>
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <header>
+            <div class="topbar">
+                <i class="fas fa-bars" id="menuToggle" onclick="toggleSidebar()"></i>
+
+                <div>
+                    <h1 id="pageTitle">Upload</h1>
+                    <p>Manage your website content easily</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- ================= UPLOAD PAGE ================= -->
+        <section id="uploadPage" class="page active">
+
+            <div class="card">
+
+                <h2>Upload Design</h2>
+
+                <!-- IMAGE LINK -->
+                <label for="imageURL">Image Link</label>
+                <input type="text" id="imageURL" name="imageURL" placeholder="Paste Image Link (ImgBB / Imgur)">
+
+                <!-- TITLE -->
+                <label for="title">Image Title</label>
+                <input type="text" id="title" name="title" placeholder="Image Title">
+
+                <!-- CATEGORY -->
+                <label for="category">Category</label>
+                <select id="category" name="category">
+                    <option value="logo">Logo Design</option>
+                    <option value="flyer">Flyer Design</option>
+                    <option value="poster">Poster Design</option>
+                    <option value="branding">Branding</option>
+                    <option value="social">Social Media Post</option>
+                    <option value="web">Web Design</option>
+                </select>
+
+                <!-- IMAGE PREVIEW -->
+                <img id="preview" alt="Image preview" class="image-preview">
+
+                <!-- BUTTON -->
+                <button type="button" onclick="uploadImage()">
+                    <i class="fas fa-cloud-upload-alt"></i> Upload
+                </button>
+
+                <p id="status"></p>
+
+            </div>
+
+        </section>
+
+        <!-- ================= GALLERY PAGE ================= -->
+        <section id="galleryPage" class="page">
+
+            <div class="card">
+                <h2>Gallery Manager</h2>
+
+                <div id="galleryGrid"></div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= SETTINGS PAGE ================= -->
+        <section id="settingsPage" class="page">
+
+            <div class="card">
+                <h2>Settings</h2>
+
+                <label for="siteName">Site Name</label>
+                <input type="text" id="siteName" name="siteName" placeholder="BRITECH DESIGNS">
+
+                <label for="adminEmail">Admin Email</label>
+                <input type="email" id="adminEmail" name="adminEmail" placeholder="admin@email.com">
+
+                <button type="button" onclick="saveSettings()">Save Settings</button>
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="js/panel.js"></script>
+    <script type="module" src="js/admin.js"></script>
+
+</body>
+
+</html>

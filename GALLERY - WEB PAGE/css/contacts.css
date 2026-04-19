@@ -1,0 +1,211 @@
+.nav-item a.active {
+    color: var(--secondary-color);
+}
+.nav-item a.active::after {
+    width: 100%;
+}
+.contact-hero {
+    height: 45vh;
+    background: var(--section-bg);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 20px;
+}
+
+.contact-content h1 {
+    font-size: 2.8rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.contact-content p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+/* =========================
+   CONTACT SECTION LAYOUT
+========================= */
+.contact-section {
+    padding: var(--section-padding) 20px;
+    background: var(--background-color);
+}
+
+.contact-container {
+    max-width: var(--container-width);
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+/* =========================
+   CONTACT INFO CARD
+========================= */
+.contact-info h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: var(--primary-color);
+}
+
+.info-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: flex-start;
+}
+
+.info-item i {
+    font-size: 20px;
+    color: var(--secondary-color);
+    margin-top: 5px;
+}
+
+.info-item h3 {
+    font-size: 1rem;
+    color: var(--text-primary);
+    margin-bottom: 5px;
+}
+
+.info-item p {
+    color: var(--text-secondary);
+}
+
+/* =========================
+   SOCIAL LINKS
+========================= */
+.social-links {
+    margin-top: 30px;
+}
+
+.social-links h3 {
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+.socials {
+    display: flex;
+    gap: 15px;
+}
+
+.social-btn {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+    background: var(--card-bg);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 5px 15px var(--shadow-color);
+
+    transition: var(--transition);
+    color: var(--primary-color);
+}
+
+.social-btn:hover {
+    background: var(--secondary-color);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   CONTACT FORM CARD
+========================= */
+.contact-form {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 25px var(--shadow-color);
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+/* INPUT FIELDS */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+
+    outline: none;
+    font-size: 14px;
+
+    transition: var(--transition);
+    background: #fff;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--secondary-color);
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+
+    background: var(--button-bg);
+    color: var(--button-text);
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 15px;
+    cursor: pointer;
+
+    transition: var(--transition);
+}
+
+.submit-btn:hover {
+    background: var(--button-hover);
+    transform: translateY(-2px);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 768px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-content h1 {
+        font-size: 2rem;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .contact-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .socials {
+        justify-content: center;
+    }
+}

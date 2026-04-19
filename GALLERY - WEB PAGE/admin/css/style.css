@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+:root {
+    /* 🎨 COLORS */
+    --primary-color: #0A3D62;
+    --secondary-color: #1E90FF;
+    --accent-color: #4DA3FF;
+    --background-color: #F5F7FA;
+    --section-bg: #FFFFFF;
+    --card-bg: #FFFFFF;
+
+    --text-primary: #1B263B;
+    --text-secondary: #5C677D;
+    --text-light: #FFFFFF;
+
+    /* 🔘 BUTTONS */
+    --button-bg: #1E90FF;
+    --button-text: #FFFFFF;
+    --button-hover: #0A3D62;
+    --border-color: #E0E6ED;
+    --hover-color: #0F4C81;
+    --shadow-color: rgba(10, 61, 98, 0.15);
+
+    /* 📐 LAYOUT */
+    --section-padding: 70px;
+    --container-width: 110
+
+}
+/* CENTER PAGE */
+body {
+    background: var(--background-color);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAIN WRAPPER */
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* CARD */
+.card {
+    width: 360px;
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px var(--shadow-color);
+    text-align: center;
+}
+
+/* TITLE */
+.card h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+/* INPUTS */
+.card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    outline: none;
+    transition: var(--transition);
+}
+
+.card input:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 8px rgba(30, 144, 255, 0.3);
+}
+
+/* BUTTON */
+.card button {
+    width: 100%;
+    padding: 12px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: var(--transition);
+}
+
+.card button:hover {
+    background: var(--button-hover);
+}
+
+/* MESSAGE */
+#msg {
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+/* LINK */
+.link {
+    margin-top: 15px;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.link a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
+/* =========================
+slogin.html page
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* PAGE BACKGROUND */
+body {
+    background: var(--background-color);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* CARD */
+.card {
+    width: 360px;
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px var(--shadow-color);
+    text-align: center;
+}
+
+/* TITLE */
+.card h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+
+/* INPUTS */
+.card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    outline: none;
+    transition: var(--transition);
+}
+
+.card input:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 8px rgba(30, 144, 255, 0.3);
+}
+
+/* BUTTON */
+.card button {
+    width: 100%;
+    padding: 12px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: var(--transition);
+}
+
+.card button:hover {
+    background: var(--button-hover);
+}
+
+/* MESSAGE */
+#msg {
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+/* LINK */
+.link {
+    margin-top: 15px;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.link a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
+/* =========================
+   RESPONSIVE DESIGN*/
+@media (max-width: 480px) {
+   
+}   

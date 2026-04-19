@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery - BRITECH DESIGNS</title>
+
+    <!-- YOUR MAIN CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/gallery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS ANIMATION LIBRARY -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <div class="logo">
+            <P>BRITECH</P>
+            <P class="soln">SOLUTIONS</P>
+        </div>
+
+        <ul class="nav-links">
+            <li class="nav-item"><a href="index.html">Home</a></li>
+            <li class="nav-item"><a href="gallery.html" class="active">Gallery</a></li>
+            <li class="nav-item"><a href="contacts.html">Contact</a></li>
+        </ul>
+
+        <div class="mobile-toggle" id="menuicon">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="hero-content" data-aos="fade-up">
+            <span class="hero-badge">Our Creative Work</span>
+            <h1>Design Gallery</h1>
+            <p>Explore posters, logos, flyers, and digital artwork created by BRITECH DESIGNS</p>
+        </div>
+    </section>
+
+    <!-- ================= FILTER BUTTONS ================= -->
+    <section class="filter-section" data-aos="fade-up">
+
+        <button class="btn" onclick="filterGallery('all')">All</button>
+        <button class="btn" onclick="filterGallery('logo')">Logos</button>
+        <button class="btn" onclick="filterGallery('flyer')">Flyers</button>
+        <button class="btn" onclick="filterGallery('poster')">Posters</button>
+        <button class="btn" onclick="filterGallery('branding')">Branding</button>
+        <button class="btn" onclick="filterGallery('social')">Social Media</button>
+        <button class="btn" onclick="filterGallery('web')">Web Design</button>
+
+    </section>
+
+    <section class="skills">
+
+        <h2 data-aos="fade-up">Our Gallery</h2>
+
+        <!-- FIREBASE WILL LOAD IMAGES HERE -->
+        <div class="skills-grid" id="galleryGrid">
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-box" data-aos="fade-up">
+                <h3>About Us</h3>
+                <p>
+                    BRITECH DESIGNS is a creative studio specializing in modern posters,
+                    logos, flyers, and digital artwork.
+                </p>
+            </div>
+
+            <div class="footer-box" data-aos="fade-up" data-aos-delay="100">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contacts.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box" data-aos="fade-up" data-aos-delay="200">
+                <h3>Services</h3>
+                <ul>
+                    <li>Poster Design</li>
+                    <li>Logo Design</li>
+                    <li>Flyers</li>
+                </ul>
+            </div>
+
+            <div class="footer-box" data-aos="fade-up" data-aos-delay="300">
+                <h3>Follow Me</h3>
+
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/_bm_muturi/" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61572128799952" title="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="https://x.com/MuturiBria20840" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://wa.me/254715412234" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+
+                <p class="footer-note">Let’s build something creative together</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 BRITECH SOLUTIONS | All Rights Reserved</p>
+        </div>
+
+        <!-- IMAGE PREVIEW MODAL -->
+        <div id="imagePreviewModal">
+            <span id="closePreview">&times;</span>
+            <img id="previewImage" src="" alt="Preview image">
+        </div>
+
+    </footer>
+
+    <script type="module" src="js/gallery.js"></script>
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+
+</body>
+
+</html>
